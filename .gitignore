@@ -1,0 +1,13 @@
+# Environment variables - API keys kabhi commit mat karo!
+.env
+
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+.Python
+.cache/
